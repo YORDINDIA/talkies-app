@@ -20,7 +20,7 @@ This repo holds the app, its optional backend and its website.
 
 - The repo root is the Flutter app (`lib/`, `android/`, `ios/`, `assets/`, `tool/`, tests).
 - `backend/` is the optional FastAPI service. `supabase/` holds its config and SQL migrations. See [Backend (optional)](#backend-optional).
-- `docs/` is the website: landing, privacy policy, support and account deletion pages. GitHub Pages serves it at https://saksham1991999.github.io/talkies-app/.
+- `docs/` is the website: landing, privacy policy, support and account deletion pages. GitHub Pages serves it at https://yordindia.github.io/talkies-app/.
 - `store/` holds the App Store and Google Play listing text and screenshots.
 
 ## Features
@@ -102,7 +102,7 @@ A build that sets `TALKIES_API_URL` changes what the app sends and stores. Do th
 1. Publish `docs/privacy.html`, `docs/delete-account.html` and `docs/support.html` (GitHub Pages).
 2. Publish the store listing text from `store/listing_data.py`. The old "no account" text is wrong for this build.
 3. Update the App Store Connect privacy label and the Google Play Data safety form by hand. Neither store reads them from this repo.
-4. Give Google Play the account deletion URL: https://saksham1991999.github.io/talkies-app/delete-account.html.
+4. Give Google Play the account deletion URL: https://yordindia.github.io/talkies-app/delete-account.html.
 
 Deleting an account also revokes the Sign in with Apple grant (App Store rule 4.8). Set `APPLE_CLIENT_ID` and `APPLE_CLIENT_SECRET` on the backend to enable it; without them deletion still works and only skips the revocation (logged, never fatal). See `backend/README.md`.
 

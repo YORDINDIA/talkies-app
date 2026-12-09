@@ -8,7 +8,7 @@ import '../l10n/gen/app_localizations.dart';
 /// is what makes an update show the sheet again, so it must match the
 /// `version:` line in pubspec.yaml. `test/l10n_format_test.dart` enforces that.
 const appVersion = '1.1.1';
-const privacyUrl = 'https://saksham1991999.github.io/talkies-app/privacy.html';
+const privacyUrl = 'https://yordindia.github.io/talkies-app/privacy.html';
 
 extension L10nX on BuildContext {
   AppLocalizations get l => AppLocalizations.of(this);

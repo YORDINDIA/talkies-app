@@ -31,9 +31,9 @@ LIMITS = {'name': 30, 'subtitle': 30, 'keywords': 100, 'promotionalText': 170, '
 REQUIRED = list(LIMITS)
 
 URLS = {
-    'supportUrl': 'https://saksham1991999.github.io/talkies-app/support.html',
-    'marketingUrl': 'https://saksham1991999.github.io/talkies-app/',
-    'privacyPolicyUrl': 'https://saksham1991999.github.io/talkies-app/privacy.html',
+    'supportUrl': 'https://yordindia.github.io/talkies-app/support.html',
+    'marketingUrl': 'https://yordindia.github.io/talkies-app/',
+    'privacyPolicyUrl': 'https://yordindia.github.io/talkies-app/privacy.html',
 }
 
 
