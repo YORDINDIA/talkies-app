@@ -1,7 +1,7 @@
 # SEO log for the Talkies landing page
 
 Cold-start note: GitHub Pages serves `main`/`docs` at
-https://saksham1991999.github.io/talkies-app/.
+https://yordindia.github.io/talkies-app/.
 Work happens on the `recommendations` branch. Nothing here is live until
 `recommendations` merges to `main` and pushes.
 
@@ -121,12 +121,12 @@ lines of description, not at English keywords.
 ## Owner steps (cannot be done from here)
 
 1. Search Console: add a URL-prefix property for
-   `https://saksham1991999.github.io/talkies-app/`, submit `sitemap.xml`,
+   `https://yordindia.github.io/talkies-app/`, submit `sitemap.xml`,
    then Request Indexing on `/`, `privacy.html`, `support.html`,
    `delete-account.html`. Coverage belongs to the whole subdirectory.
-2. Optional: in the `saksham1991999.github.io` repo (the only place a
+2. Optional: in the `yordindia.github.io` repo (the only place a
    host-root robots.txt can live), add one line:
-   `Sitemap: https://saksham1991999.github.io/talkies-app/sitemap.xml`
+   `Sitemap: https://yordindia.github.io/talkies-app/sitemap.xml`
    Needs owner OK, different repo.
 3. Deploy = merge `recommendations` to `main` + push. That push also makes
    `delete-account.html` live (the Play submission needs its URL). Ask
